@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Avanish Yadav’s portfolio of Java desktop applications, MERN web development, and network automation projects.">
+<meta name="theme-color" content="#111913">
+<title>Avanish Yadav | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: dark;
+  --background: #111913;
+  --panel: #19241b;
+  --border: #344436;
+  --ink: #faf7e9;
+  --muted: #bbc8b8;
+  --lime: #d7fa84;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--background); color: var(--ink); font: 1rem/1.65 Inter, system-ui, sans-serif; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--lime); outline-offset: 5px; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+header { border-bottom: 1px solid var(--border); }
+nav { min-height: 74px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+nav a { text-decoration: none; }
+.wordmark { font-weight: 700; }
+.links { display: flex; flex-wrap: wrap; gap: clamp(14px, 3vw, 34px); color: var(--muted); font-size: .9rem; }
+.links a:hover, footer a:hover { color: var(--lime); }
+.hero { padding: clamp(65px, 11vw, 155px) 0 90px; display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: clamp(30px, 7vw, 94px); }
+.eyebrow { color: var(--lime); font-size: .8rem; font-weight: 700; letter-spacing: .06em; }
+h1, h2, h3, .monogram { font-family: "Space Grotesk", Inter, system-ui, sans-serif; line-height: 1.05; margin: 0; }
+h1 { font-size: clamp(3.55rem, 9vw, 8rem); letter-spacing: -.09em; }
+h2 { font-size: clamp(2.25rem, 5vw, 4rem); letter-spacing: -.065em; }
+h3 { font-size: clamp(1.65rem, 3vw, 2.4rem); letter-spacing: -.05em; }
+.lead { color: var(--muted); max-width: 49ch; font-size: clamp(1.05rem, 2vw, 1.26rem); }
+.actions, .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions { margin-top: 30px; }
+.button { display: inline-block; text-decoration: none; padding: .7rem 1.1rem; border: 1px solid var(--border); border-radius: 8px; font-weight: 700; }
+.button:hover { border-color: var(--lime); }
+.primary { background: var(--lime); color: #182118; border-color: var(--lime); }
+.primary:hover { background: #e4ffad; }
+.monogram {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  width: min(100%, 320px);
+  justify-self: center;
+  border: 1px solid #aac967;
+  border-radius: 32px;
+  color: var(--lime);
+  background: repeating-linear-gradient(135deg, #203026 0 14px, #23352a 14px 28px);
+  box-shadow: 9px 9px 0 #465e3c;
+  font-size: clamp(4rem, 11vw, 9rem);
+  font-weight: 700;
+  letter-spacing: -.11em;
+  transform: rotate(-5deg);
+}
+section { scroll-margin-top: 24px; }
+.work { padding: 50px 0 76px; border-top: 1px solid var(--border); }
+.grid { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+article { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: clamp(22px, 4vw, 36px); display: flex; flex-direction: column; }
+article h3 { margin-top: 8px; }
+article p:not(.eyebrow) { color: var(--muted); }
+.tags { list-style: none; padding: 0; margin: auto 0 0; }
+.tags li { font-size: .8rem; border: 1px solid var(--border); padding: 3px 10px; border-radius: 999px; }
+.about { border-block: 1px solid var(--border); padding: 55px 0; display: grid; grid-template-columns: .65fr 1.35fr; gap: 25px; }
+.about p { margin: 0; color: var(--muted); max-width: 64ch; }
+footer { padding: 55px 0 65px; }
+@media (max-width: 720px) {
+  .hero, .grid, .about { grid-template-columns: 1fr; }
+  .hero { padding-bottom: 66px; }
+  .monogram { justify-self: start; width: 112px; font-size: 3rem; grid-row: 1; border-radius: 17px; }
+}
+@media (max-width: 390px) {
+  .wrap { width: calc(100% - 32px); }
+  nav { align-items: flex-start; flex-direction: column; justify-content: center; gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="wordmark" href="#">Avanish Yadav</a>
+    <div class="links"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <p class="eyebrow">Java &amp; MERN Development</p>
+      <h1 id="name">Avanish Yadav</h1>
+      <p class="lead">I build Java desktop apps and full-stack web applications. My work includes an expense tracker, a PDF résumé builder, and a job portal with an employer dashboard.</p>
+      <div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button" href="https://github.com/Avanish3077">GitHub profile ↗</a></div>
+    </div>
+    <div class="monogram" aria-hidden="true">AY</div>
+  </section>
+  <section id="work" class="work" aria-labelledby="work-title">
+    <h2 id="work-title">Selected projects</h2>
+    <div class="grid">
+      <article>
+        <p class="eyebrow">Desktop application</p>
+        <h3>Expense Tracker</h3>
+        <p>Record daily expenses, review spending totals, and export records to CSV. The app supports account registration and uses bcrypt to hash passwords.</p>
+        <ul class="tags"><li>Java</li><li>JavaFX</li><li>SQLite</li></ul>
+      </article>
+      <article>
+        <p class="eyebrow">Ardent Computech internship</p>
+        <h3>Job Portal</h3>
+        <p>A platform for recruiters and job seekers. Employers can post jobs and track applications from a dashboard.</p>
+        <ul class="tags"><li>MongoDB</li><li>Express.js</li><li>React</li><li>Node.js</li></ul>
+      </article>
+      <article>
+        <p class="eyebrow">Desktop application</p>
+        <h3>Resume Builder</h3>
+        <p>Enter résumé details in a JavaFX form and generate a formatted PDF with iText.</p>
+        <ul class="tags"><li>Java</li><li>JavaFX</li><li>iText</li></ul>
+      </article>
+      <article>
+        <p class="eyebrow">Networking project</p>
+        <h3>Network Configuration &amp; Compliance</h3>
+        <p>Explored automated configuration with NETCONF and YANG. The project also included a RIP routing demonstration in Cisco Packet Tracer.</p>
+        <ul class="tags"><li>NETCONF</li><li>YANG</li><li>Packet Tracer</li></ul>
+      </article>
+    </div>
+  </section>
+  <section class="about" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About me</h2>
+    <p>I completed my B.E. in Information Technology in 2025 at the University Institute of Technology, The University of Burdwan. During my internship at Ardent Computech, I worked on the Job Portal using the MERN stack.</p>
+  </section>
+</main>
+<footer class="wrap" id="contact">
+  <h2>Get in touch</h2>
+  <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/avanish-b64b38246/">LinkedIn ↗</a><a class="button" href="https://github.com/Avanish3077">GitHub ↗</a></div>
+</footer>
+</body>
+</html>
